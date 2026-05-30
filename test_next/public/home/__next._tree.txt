@@ -1,0 +1,6 @@
+:HL["/assets/test_next/home/_next/static/chunks/054tw5mzdlmqk.css","style"]
+:HL["/assets/test_next/home/_next/static/media/797e433ab948586e-s.p.09zddjkbdep5a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/assets/test_next/home/_next/static/media/caa3a2e1cccd8315-s.p.09~u27dqhyhd6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["https://camo.githubusercontent.com/17c2a7e426a7bc98c14819fae7677b453df67d946d90637b0301adbb529ff09d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4672617070652d626c61636b3f7374796c653d666c61742d737175617265266c6f676f3d667261707065","image"]
+:HL["https://camo.githubusercontent.com/42ff8abe335c3fbb822b1716f0efd4ecfc4245af7616c29fd15293073fb359c6/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4e6578742e6a732d626c61636b3f7374796c653d666c61742d737175617265266c6f676f3d6e6578742e6a73","image"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"fnoTgIfFY4viFz55xokd8"}
