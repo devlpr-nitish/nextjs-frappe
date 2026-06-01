@@ -5,6 +5,9 @@ app_description = "this is next js app for testing the setup"
 app_email = "devlprnitish@gmail.com"
 app_license = "mit"
 
+# Proxy Next.js through Frappe — routes /frontend and /_next to port 3000
+page_renderer = ["next_js.proxy.NextJSProxyRenderer"]
+
 # Apps
 # ------------------
 
@@ -86,7 +89,8 @@ app_license = "mit"
 # ------------
 
 # before_install = "next_js.install.before_install"
-# after_install = "next_js.install.after_install"
+after_install = "next_js.setup.after_install"
+after_migrate = "next_js.setup.after_migrate"
 
 # Uninstallation
 # ------------
@@ -114,7 +118,7 @@ app_license = "mit"
 # ------------------
 # To hook into the build process
 
-# after_build = "next_js.build.after_build"
+after_build = "next_js.build.after_build"
 
 # Desk Notifications
 # ------------------
